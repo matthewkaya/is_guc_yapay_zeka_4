@@ -1,0 +1,1 @@
+# is_guc_yapay_zeka_4
